@@ -1,6 +1,6 @@
 {
-  "versionCode": 52,
-  "versionName": "1.4",
-  "url": "https://github.com/itsbaddabingbaddabong-bot/ForceClean-Pro-Download/releases/download/v1.4/forceclean-pro-1.4.apk",
-  "notes": "The app checks the download page for a newer file. If one is there, it downloads it and asks you to install it. You still tap to confirm."
+  "versionCode": 53,
+  "versionName": "1.5",
+  "url": "https://github.com/itsbaddabingbaddabong-bot/ForceClean-Pro-Download/releases/download/v1.5/forceclean-pro-1.5.apk",
+  "notes": "Update available sits on the home screen when a newer file is ready. You tap it to install. When it finishes, the app says Update successful."
 }
